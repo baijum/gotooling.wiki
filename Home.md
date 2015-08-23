@@ -18,3 +18,10 @@ add-apt-repository ppa:nginx/stable -y
 apt-get update -y
 apt-get install nginx -y
 ```
+
+## Architecture
+
+Main Site (push state): https://gotool.in/
+API backend: https://api.gotool.in/v1/
+Static content: https://static.gotool.in/
+Redirects: http://www.gotool.in/ -> https://gotool.in/ , https://www.gotool.in/ -> https://gotool.in/
